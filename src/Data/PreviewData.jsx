@@ -138,7 +138,9 @@ export const  appDevPreviewData = [
     },
     {
         id: "blockchain-coc",
-        headline: "Blockchain Chain of Command",
+        headline: "Blockchain Chain of Custody",
+        imgsrc: "/thumbnail/blockchain-coc.png",
+        summary: "Python command line digital custody form"
     }
 ]
 

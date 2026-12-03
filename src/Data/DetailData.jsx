@@ -615,5 +615,47 @@ export const detailData = {
         {
             "src": "/details/hotel-together/home.png"
         }]
+    },
+    "blockchain-coc": {
+        "header": "Blockchain Chain of Custody",
+        "description": "This project serves as a digital chain custody form. A chain of custody form keeps a record of how evidence is being handled and by who. It keeps documentation of all the people who interacted with the evidence and how it was handled. This project documents actions the same way a chain of custody form does while maintaining the integrity and immutability of the evidence recorded. It uses a blockchain to secure the list of records and to maintain system integrity. This project was designed and implemented by Marina Nasralla, Italia Alanis Martin & Buthaina Alassafi as Part of CSE 469: Computer Networks and Forensics FA24.",
+        "sections": [{
+            "sectionHeader": "Commands Implemented",
+            "media": [{
+                "src": "/details/blockchain-coc/init.png",
+                "caption": "init",
+                "contain": true
+            },
+            {
+                "src": "/details/blockchain-coc/add.png",
+                "caption": "add",
+                "contain": true
+            },
+            {
+                "src": "/details/blockchain-coc/checkin.png",
+                "caption": "checkin",
+                "contain": true
+            },
+            {
+                "src": "/details/blockchain-coc/checkout.png",
+                "caption": "checkout",
+                "contain": true
+            },
+            {
+                "src": "/details/blockchain-coc/remove.png",
+                "caption": "remove",
+                "contain": true
+            },
+            {
+                "src": "/details/blockchain-coc/show-history.png",
+                "caption": "show history",
+                "contain": true
+            },
+            {
+                "src": "/details/blockchain-coc/verify.png",
+                "caption": "verify",
+                "contain": true
+            }]
+        }]
     }
 }
