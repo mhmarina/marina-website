@@ -657,5 +657,16 @@ export const detailData = {
                 "contain": true
             }]
         }]
+    },
+    "gpa-calculator": {
+        "header": "JavaFX GPA Calculator",
+        "description": "I wrote this desktop tool because I had a personal need for a simple GPA calculator, and didn't love the available online options. I wrote it using JavaFX for GUI, maven for build and H2DB for data persistence.",
+        "hero": [{
+            "src": "/thumbnail/gpa-calculator.png"
+        }],
+        "links": [{
+            "domain": "github",
+            "url": "https://github.com/mhmarina/GPA-calculator"
+        }]
     }
 }

@@ -129,6 +129,8 @@ export const  appDevPreviewData = [
     {
         id: "gpa-calculator",
         headline: "GPA Calculator",
+        imgsrc: "/thumbnail/gpa-calculator.png",
+        summary: "JavaFX GPA Calculator"
     },
     {
         id: "discord-trivia-bot",
