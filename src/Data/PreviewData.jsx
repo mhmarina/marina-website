@@ -56,11 +56,6 @@ export const gamesPreviewData = [
         id: "evolution",
         headline: "Evolution",
         imgsrc: "/thumbnail/evolution.png"
-    },
-    {   
-        id: "altheias-revenge",
-        headline: "Altheia's Revenge",
-        imgsrc: "/thumbnail/alethia-revenge.png"
     }
 ]
 /** @type {PreviewData[]} */
