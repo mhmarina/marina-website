@@ -10,6 +10,12 @@
 
 /** @type {PreviewData[]} */
 export const gamesPreviewData = [
+    {   
+        id: "alder-mayo",
+        headline: "Alder Mayo",
+        summary: "VR digital twin of stroke patients for Mayoclinic students, associated with NEXT Lab @ ASU.",
+        imgsrc: "/thumbnail/alder-mayo.png"
+    },
     {
         id: "breathe",
         headline: "Breathe",
@@ -17,10 +23,22 @@ export const gamesPreviewData = [
         imgsrc: "/thumbnail/breathe.png"
     },
     {   
-        id: "alder-mayo",
-        headline: "Alder Mayo",
-        summary: "VR digital twin of stroke patients for Mayoclinic students, associated with NEXT Lab @ ASU.",
-        imgsrc: "/thumbnail/alder-mayo.png"
+        id: "plastic-seas",
+        headline: "Plastic Seas",
+        imgsrc: "/thumbnail/plastic-seas.png",
+        "summary": "Top 10 Finalist at MIT Reality Hack 2025"
+    },
+    {   
+        id: "zoom-spark",
+        headline: "Zoom Spark",
+        summary: "Platformer that teaches about SDKs for ASU x Zoom Spark 2025",
+        imgsrc: "/thumbnail/zoom-spark.png"
+    },
+    {   
+        id: "valkyrie",
+        headline: "Valkyrie",
+        summary: "Solo made 2D platformer on Gamemaker2",
+        imgsrc: "/thumbnail/valkyrie.png"
     },
     {   
         id: "santa-slays",
@@ -33,24 +51,6 @@ export const gamesPreviewData = [
         headline: "Barmade",
         summary: "Take care of your bar! Developed by Tsunami Surfers Studios",
         imgsrc: "/thumbnail/barmade.png"
-    },
-    {   
-        id: "valkyrie",
-        headline: "Valkyrie",
-        summary: "Solo made 2D platformer on Gamemaker2",
-        imgsrc: "/thumbnail/valkyrie.png"
-    },
-    {   
-        id: "zoom-spark",
-        headline: "Zoom Spark",
-        summary: "Platformer that teaches about SDKs for ASU x Zoom Spark 2025",
-        imgsrc: "/thumbnail/zoom-spark.png"
-    },
-    {   
-        id: "plastic-seas",
-        headline: "Plastic Seas",
-        imgsrc: "/thumbnail/plastic-seas.png",
-        "summary": "Top 10 Finalist at MIT Reality Hack 2025"
     },
     {   
         id: "evolution",
@@ -66,12 +66,6 @@ export const gamesPreviewData = [
 /** @type {PreviewData[]} */
 export const graphicsPreviewData = [
     {
-        id: "dancing-dog",
-        headline: "Dancing Dog",
-        summary: "...and other WebGL projects!",
-        imgsrc: "/thumbnail/webgl-dog.png"
-    },
-    {
         id: "minecraft-dataviz",
         headline: "Minecraft Data Viz Platform",
         summary: "Server uptime & historical data",
@@ -84,16 +78,22 @@ export const graphicsPreviewData = [
         imgsrc: "/thumbnail/banned-book.jpg"
     },
     {
-        id: "virtual-biz-card",
-        headline: "Virtual Business Card",
-        summary: "CSS Exercise!",
-        imgsrc: "/thumbnail/virtual-biz-card.png"
-    },
-    {
         id: "monogame-game-engine",
         headline: "Monogame Game Engine",
         summary: "Created a monogame game engine",
         imgsrc: "/thumbnail/monogame.png"
+    },
+    {
+        id: "dancing-dog",
+        headline: "Dancing Dog",
+        summary: "...and other WebGL projects!",
+        imgsrc: "/thumbnail/webgl-dog.png"
+    },
+    {
+        id: "virtual-biz-card",
+        headline: "Virtual Business Card",
+        summary: "CSS Exercise!",
+        imgsrc: "/thumbnail/virtual-biz-card.png"
     }
 ]
 
@@ -132,12 +132,6 @@ export const  appDevPreviewData = [
     //     headline: "GrooveCatcher",
     // },
     {
-        id: "gpa-calculator",
-        headline: "GPA Calculator",
-        imgsrc: "/thumbnail/gpa-calculator.png",
-        summary: "JavaFX GPA Calculator"
-    },
-    {
         id: "discord-trivia-bot",
         headline: "Discord Trivia Bot",
         summary: "Invite this bot to your channel and play trivia!",
@@ -148,7 +142,13 @@ export const  appDevPreviewData = [
         headline: "Blockchain Chain of Custody",
         imgsrc: "/thumbnail/blockchain-coc.png",
         summary: "Python command line digital custody form"
-    }
+    },
+    {
+        id: "gpa-calculator",
+        headline: "GPA Calculator",
+        imgsrc: "/thumbnail/gpa-calculator.png",
+        summary: "JavaFX GPA Calculator"
+    },
 ]
 
 /** @type {PreviewData[]} */
@@ -158,25 +158,25 @@ export const artPreviewData = [
     //     headline: "Gallery",
     // },
     {
-        id: "sdfc-marketing",
-        headline: "SDFC Marketing & Graphic Design",
-        imgsrc: "/thumbnail/sdfc-marketing.png"
-    },
-    {
         id: "soda-marketing",
         headline: "SoDA Marketing",
         imgsrc: "/thumbnail/soda.png"
     },
     {
-        id: "witc",
-        headline: "Ada Lovelace Summit Marketing Campaign",
-        imgsrc: "/thumbnail/witc.png"
+        id: "sdfc-marketing",
+        headline: "SDFC Marketing & Graphic Design",
+        imgsrc: "/thumbnail/sdfc-marketing.png"
     },
     {
         id: "animations",
         headline: "Animation",
         imgsrc: "/thumbnail/animation.png",
         summary: "My animation experiments!"
+    },
+    {
+        id: "witc",
+        headline: "Ada Lovelace Summit Marketing Campaign",
+        imgsrc: "/thumbnail/witc.png"
     },
     {
         id: "hotel-together",
