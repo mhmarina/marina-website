@@ -57,11 +57,11 @@ export const gamesPreviewData = [
         headline: "Evolution",
         imgsrc: "/thumbnail/evolution.png"
     },
-    {   
-        id: "altheias-revenge",
-        headline: "Alethia's Revenge",
-        imgsrc: "/thumbnail/alethia-revenge.png"
-    }
+    // {   
+    //     id: "altheias-revenge",
+    //     headline: "Alethia's Revenge",
+    //     imgsrc: "/thumbnail/alethia-revenge.png"
+    // }
 ]
 /** @type {PreviewData[]} */
 export const graphicsPreviewData = [
@@ -127,13 +127,15 @@ export const mlPreviewData = [
 
 /** @type {PreviewData[]} */
 export const  appDevPreviewData = [
-    {
-        id: "groovecatcher",
-        headline: "GrooveCatcher",
-    },
+    // {
+    //     id: "groovecatcher",
+    //     headline: "GrooveCatcher",
+    // },
     {
         id: "gpa-calculator",
         headline: "GPA Calculator",
+        imgsrc: "/thumbnail/gpa-calculator.png",
+        summary: "JavaFX GPA Calculator"
     },
     {
         id: "discord-trivia-bot",
@@ -143,16 +145,18 @@ export const  appDevPreviewData = [
     },
     {
         id: "blockchain-coc",
-        headline: "Blockchain Chain of Command",
+        headline: "Blockchain Chain of Custody",
+        imgsrc: "/thumbnail/blockchain-coc.png",
+        summary: "Python command line digital custody form"
     }
 ]
 
 /** @type {PreviewData[]} */
 export const artPreviewData = [
-    {
-        id: "gallery",
-        headline: "Gallery",
-    },
+    // {
+    //     id: "gallery",
+    //     headline: "Gallery",
+    // },
     {
         id: "sdfc-marketing",
         headline: "SDFC Marketing & Graphic Design",
