@@ -1,6 +1,6 @@
 import { FeatureLink } from "../Components/FeatureLinks";
 import { Link } from "../Components/Link";
-import { appDevPreviewData, artPreviewData, gamesPreviewData, mlPreviewData } from "../Data/PreviewData";
+import { appDevPreviewData, artPreviewData, gamesPreviewData, graphicsPreviewData, mlPreviewData } from "../Data/PreviewData";
 
 // home hero
 export function ProfileContainer(){
@@ -25,8 +25,11 @@ export function ProfileContainer(){
             <div className="featured-img-container">
                 <FeatureLink item={mlPreviewData.find(item => item.id == "marinagan")}/>
                 <FeatureLink item={gamesPreviewData.find(item => item.id == "plastic-seas")}/>
+                {/* <FeatureLink item={gamesPreviewData.find(item => item.id == "alder-mayo")}/> */}
+                <FeatureLink item={graphicsPreviewData.find(item => item.id == "minecraft-dataviz")}/>
+                {/* <FeatureLink item={appDevPreviewData.find(item => item.id == "blockchain-coc")}/> */}
+                <FeatureLink item={artPreviewData.find(item => item.id == "soda-marketing")}/>
                 <FeatureLink item={artPreviewData.find(item => item.id == "animations")}/>
-                <FeatureLink item={appDevPreviewData.find(item => item.id == "discord-trivia-bot")}/>
             </div>
         </div>
     )
