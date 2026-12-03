@@ -603,5 +603,17 @@ export const detailData = {
                 "contain": true
             },
         ]}
-    ]}
+    ]},
+    "hotel-together": {
+        "header": "Hotel Together Logo Design",
+        "description": "I was tasked with creating the logo for Hotel Together, a multiplayer hotel management game by Danae Troupe.",
+        "hero": [
+        {
+            "src": "/details/hotel-together/artboard.png",
+            "caption": "Development of the logo for Hotel Together"
+        },
+        {
+            "src": "/details/hotel-together/home.png"
+        }]
+    }
 }
