@@ -122,10 +122,10 @@ export const mlPreviewData = [
 
 /** @type {PreviewData[]} */
 export const  appDevPreviewData = [
-    {
-        id: "groovecatcher",
-        headline: "GrooveCatcher",
-    },
+    // {
+    //     id: "groovecatcher",
+    //     headline: "GrooveCatcher",
+    // },
     {
         id: "gpa-calculator",
         headline: "GPA Calculator",
@@ -148,10 +148,10 @@ export const  appDevPreviewData = [
 
 /** @type {PreviewData[]} */
 export const artPreviewData = [
-    {
-        id: "gallery",
-        headline: "Gallery",
-    },
+    // {
+    //     id: "gallery",
+    //     headline: "Gallery",
+    // },
     {
         id: "sdfc-marketing",
         headline: "SDFC Marketing & Graphic Design",
