@@ -31,7 +31,7 @@ export const gamesPreviewData = [
     {   
         id: "barmade",
         headline: "Barmade",
-        summary: "WIP-Take care of your bar!",
+        summary: "Take care of your bar! Developed by Tsunami Surfers Studios",
         imgsrc: "/thumbnail/barmade.png"
     },
     {   
@@ -173,5 +173,11 @@ export const artPreviewData = [
         headline: "Animation",
         imgsrc: "/thumbnail/animation.png",
         summary: "My animation experiments!"
+    },
+    {
+        id: "hotel-together",
+        headline: "Hotel Together",
+        summary: "Logo design for the game Hotel Together",
+        imgsrc: "/thumbnail/hotel-together.png"
     }
 ]
