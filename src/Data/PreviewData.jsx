@@ -118,7 +118,7 @@ export const mlPreviewData = [
         imgsrc: "/thumbnail/k-means.png"
     },
     {
-        id: "z-alogithm-viz",
+        id: "z-algorithm-viz",
         headline: "Z algorithm",
         summary: "Helper for the Z Algorithm for exact pattern matching",
         imgsrc: "/thumbnail/z-algo.png"

@@ -24,7 +24,7 @@
 
 /**
  * @typedef {Object} Link
- * @property {string} domain //ex github, determin icon, or use a helper function
+ * @property {string} domain //ex github, determine icon, or use a helper function
  * @property {string} url
  * @property {string} display
  */
@@ -95,7 +95,7 @@ export const detailData = {
     },
     "alder-mayo":{
         "header": "Alder Mayo",
-        "description": "In a partnership with Mayo Clinic, a team of Next Lab student workers created a virtual reality training simulation for medical students to practice diagnosing strokes. As a programmer on this project with NEXT Lab, I worked on desigining and implementing responsive, event driven systems, both XR and desktop controls, User Interface, Audio recognition, and more.",
+        "description": "In a partnership with Mayo Clinic, a team of NEXT Lab student workers created a virtual reality training simulation for medical students to practice diagnosing strokes. As a programmer on this project with NEXT Lab, I worked on designing and implementing responsive, event driven systems, both XR and desktop controls, User Interface, Audio recognition, and more.",
         "links": [{
             "domain": "unity",
             "url": "https://alder-mayo-sept-8-2025.netlify.app/",
@@ -104,7 +104,7 @@ export const detailData = {
         {
             "domain": "readme",
             "url": "https://nextlab.asu.edu/alder-mayo/",
-            "display": "Read Next Lab's blog"
+            "display": "Read NEXT Lab's blog"
         }],
         "hero": [{
             "src": "/details/alder-mayo/aldermayo.webp"
@@ -150,12 +150,12 @@ export const detailData = {
         }],
         "sections": [{
             "sectionHeader": "ASU's Zoom Spark Challenge",
-            "description": "This game was created for ASU's Zoom Spark challenge for Fall 2025. The ask was to create a game that teaches player about SDKs, particularly zoom's SDKs. This game was selected as second place winner among ~10 submissions!"
+            "description": "This game was created for ASU's Zoom Spark challenge for Fall 2025. The ask was to create a game that teaches players about SDKs, particularly Zoom's SDKs. This game was selected as second place winner among ~10 submissions!"
         }]
     },
     "santa-slays":{
         "header": "Santa Slays",
-        "description": "Santa Slays is a christmas themed FPS where you play as santa trying to put gifts in his sleigh as he fights off evil snowmen. This was created as part of Activision Blizzard (ABK)'s 2023 Christmas Game Jam and was also the first game I ever developed on Unity! I worked on UI integration, scene design (including post processing), audio integration as well as a few illustrations.",
+        "description": "Santa Slays is a Christmas themed FPS where you play as Santa trying to put gifts in his sleigh as he fights off evil snowmen. This was created as part of Activision Blizzard (ABK)'s 2023 Christmas Game Jam and was also the first game I ever developed on Unity! I worked on UI integration, scene design (including post processing), audio integration as well as a few illustrations.",
         "hero": [{
             "src": "/details/santa-slays/santa-slays.jpg"
         },
@@ -175,7 +175,7 @@ export const detailData = {
         {
             "domain": "itch.io",
             "url": "https://anis-karam.itch.io/santa-slays-macos",
-            "display": "Play Santa Slays on MacOS!"
+            "display": "Play Santa Slays on macOS!"
         },
         {
             "domain": "github",
@@ -211,7 +211,7 @@ export const detailData = {
         },
         {
             "domain": "youtube",
-            "url": "https://www.youtube.com/watch?v=NBFljO0--6o&t=1s0"
+            "url": "https://www.youtube.com/watch?v=NBFljO0--6o&t=1s"
         },
         {
             "domain": "github",
@@ -244,7 +244,7 @@ export const detailData = {
     },
     "evolution": {
         "header": "Evolution",
-        "description": "Created for Gameheads with the theme, 'Evolution'. I wanted to incorporate the idea of breaking boundaries by having the player literally breaking down walls, bringing color to people's lives and then eventually destroying the 'box' that trapped everybody in. The player is able to inspire these people by constantly moving, while the rest remain stagnant. I also wanted to incorporate the idea of 'evolution causes epxansion'. I tried doing this by having the player gain an extra move, and expand their screen view everytime they 'evolved' or broke down a wall. This game was created using Gamemaker2, using the framework created in my other project, Valkyrie.",
+        "description": "Created for Gameheads with the theme, 'Evolution'. I wanted to incorporate the idea of breaking boundaries by having the player literally breaking down walls, bringing color to people's lives and then eventually destroying the 'box' that trapped everybody in. The player is able to inspire these people by constantly moving, while the rest remain stagnant. I also wanted to incorporate the idea of 'evolution causes expansion'. I tried doing this by having the player gain an extra move, and expand their screen view every time they 'evolved' or broke down a wall. This game was created using Gamemaker2, using the framework created in my other project, Valkyrie.",
         "links": [{
             "domain": "itch.io",
             "display": "Play on itch!",
@@ -312,7 +312,7 @@ export const detailData = {
         }],
         "iframe": "https://mhmarina.github.io/k-means/"
     },
-    "z-alogithm-viz":{
+    "z-algorithm-viz":{
         "header": "Z-Algorithm Visualization",
         "links": [{
             "domain": "github",
@@ -341,7 +341,7 @@ export const detailData = {
             },
             {
                 "src": "/details/income-predictor/treemap.png",
-                "caption": " Using one hot encoding, we also get a weight for each specific category of categorical features, which we break down and represent as a Tree-map."
+                "caption": "Using one hot encoding, we also get a weight for each specific category of categorical features, which we break down and represent as a Tree-map."
             },
             {
                 "src": "/details/income-predictor/sparklines.png",
@@ -354,7 +354,7 @@ export const detailData = {
         },
         {
             "sectionHeader": "Class Prediction",
-            "description": " Given a set of one or more variables, predict whether a person would make above or equal, or below 50K. The deliverable for this is an interactive Machine Learning (ML) prediction model. The goal is to train prediction models, and provide a command line interface for users to interact with either. The user should be able to provide as many or as little information as possible, and the models should be able to handle missing data via imputation. Furthermore, visualizations should give the users the ability to ”eyeball” or infer predicted class given a set of variables. For this project, I used scikit-learn (python) to train both a Naive Bayes and a Logistic Regression model, and provided a CLI for users to interact with and compare them. You can find the code and running instructions on the Github link provided!"
+            "description": "Given a set of one or more variables, predict whether a person would make above or equal, or below 50K. The deliverable for this is an interactive Machine Learning (ML) prediction model. The goal is to train prediction models, and provide a command line interface for users to interact with either. The user should be able to provide as many or as little information as possible, and the models should be able to handle missing data via imputation. Furthermore, visualizations should give the users the ability to \"eyeball\" or infer predicted class given a set of variables. For this project, I used scikit-learn (python) to train both a Naive Bayes and a Logistic Regression model, and provided a CLI for users to interact with and compare them. You can find the code and running instructions on the Github link provided!"
         }],
         "links": [{
             "domain": "github",
@@ -363,7 +363,7 @@ export const detailData = {
         {
             "domain": "github",
             "url": "https://github.com/mhmarina/income-prediction/blob/master/app/viz.ipynb",
-            "display": "Check out the jupyter notebook!"
+            "display": "Check out the Jupyter notebook!"
         }]
     },
     "marinagan": {
@@ -385,7 +385,7 @@ export const detailData = {
         },
         {
             "sectionHeader": "Training",
-            "description": "To help the training, I used a small training rate, an even smaller training rate for the discriminator, trained the discriminator slower that the generator, and used label smoothing. This was all done to make the discriminator's job a little harder as it had an advantage given the small dataset. For training, I used pytorch as well as Google colab on VSCode. The result is a weird looking thing that sort of resembles a person in my style!"
+            "description": "To help the training, I used a small training rate, an even smaller training rate for the discriminator, trained the discriminator slower than the generator, and used label smoothing. This was all done to make the discriminator's job a little harder as it had an advantage given the small dataset. For training, I used pytorch as well as Google colab on VSCode. The result is a weird looking thing that sort of resembles a person in my style!"
         }],
         "links": [{
             "domain": "github",
@@ -406,7 +406,7 @@ export const detailData = {
         "description": "My animation experiments!",
         "hero": [{
             "src": "/details/animations/kirby.GIF",
-            "caption": "kirby jump cycle! Created in Procreate."
+            "caption": "Kirby jump cycle! Created in Procreate."
         },
         {
             "src": "/details/animations/pinky-pie.GIF",
@@ -477,7 +477,7 @@ export const detailData = {
     },
     "witc": {
         "header": "Ada Lovelace Summit",
-        "description": "The Ada Lovelace Summit is Arizona State Univeristy's first Women in Technology conference, an initiative by The Software Developers Association (SoDA) and Women in Computer Science (WiTC) at ASU. As marketing officer, I was responsible for the marketing and the branding of the conference, including graphic design for social media and t-shirt designs. This initiative was personally important to me and I am proud to have been a part of it.",
+        "description": "The Ada Lovelace Summit is Arizona State University's first Women in Technology conference, an initiative by The Software Developers Association (SoDA) and Women in Computer Science (WiTC) at ASU. As marketing officer, I was responsible for the marketing and the branding of the conference, including graphic design for social media and t-shirt designs. This initiative was personally important to me and I am proud to have been a part of it.",
         "hero": [{
             "src": "/details/witc/7.png"
         },
@@ -489,7 +489,7 @@ export const detailData = {
         },
         {
             "src": "/details/witc/10.png",
-            "caption": "Social Media Graphics for Carasoul Post"
+            "caption": "Social Media Graphics for Carousel Post"
         },
         {
             "src": "/details/witc/tshirt.png",
@@ -501,7 +501,7 @@ export const detailData = {
         "description": "During my Senior year and my Masters, I served as a marketing officer and lead graphic designer for the Software Developers Association. I was responsible for a complete revamp of their brand, as well as marketing graphics for all key and weekly events, and merch.",
         "sections": [{
             "sectionHeader": "Revamp",
-            "description": "My first task as marketing officer was a complete rebrand of SoDA at ASU. This involved redesiging the logo and redefining their brand, which included color palettes, fonts, graphics and cute mascots :)",
+            "description": "My first task as marketing officer was a complete rebrand of SoDA at ASU. This involved redesigning the logo and redefining their brand, which included color palettes, fonts, graphics and cute mascots :)",
             "media": [{
                 "src": "/details/soda/revamp/logo.png",
                 "contain": true
@@ -527,7 +527,6 @@ export const detailData = {
                 "src": "/details/soda/revamp/mentorship.jpeg",
                 "caption": "Graphics for our Mentorship Program"
             },
-            ,
             {
                 "src": "/details/soda/revamp/service-award.JPG",
                 "caption": "I was given the Outstanding Service award for my contributions"
@@ -618,7 +617,7 @@ export const detailData = {
     },
     "blockchain-coc": {
         "header": "Blockchain Chain of Custody",
-        "description": "This project serves as a digital chain custody form. A chain of custody form keeps a record of how evidence is being handled and by who. It keeps documentation of all the people who interacted with the evidence and how it was handled. This project documents actions the same way a chain of custody form does while maintaining the integrity and immutability of the evidence recorded. It uses a blockchain to secure the list of records and to maintain system integrity. This project was designed and implemented by Marina Nasralla, Italia Alanis Martin & Buthaina Alassafi as Part of CSE 469: Computer Networks and Forensics FA24.",
+        "description": "This project serves as a digital chain of custody form. A chain of custody form keeps a record of how evidence is being handled and by whom. It keeps documentation of all the people who interacted with the evidence and how it was handled. This project documents actions the same way a chain of custody form does while maintaining the integrity and immutability of the evidence recorded. It uses a blockchain to secure the list of records and to maintain system integrity. This project was designed and implemented by Marina Nasralla, Italia Alanis Martin & Buthaina Alassafi as Part of CSE 469: Computer Networks and Forensics FA24.",
         "sections": [{
             "sectionHeader": "Commands Implemented",
             "media": [{
