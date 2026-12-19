@@ -46,12 +46,12 @@ export const gamesPreviewData = [
         summary: "Christmas themed FPS for ABK Game Jam 2023",
         imgsrc: "/thumbnail/santa-slays.png"
     },
-    {   
-        id: "barmade",
-        headline: "Barmade",
-        summary: "Take care of your bar! Developed by Tsunami Surfers Studios",
-        imgsrc: "/thumbnail/barmade.png"
-    },
+    // {   
+    //     id: "barmade",
+    //     headline: "Barmade",
+    //     summary: "Take care of your bar! Developed by Tsunami Surfers Studios",
+    //     imgsrc: "/thumbnail/barmade.png"
+    // },
     {   
         id: "evolution",
         headline: "Evolution",
