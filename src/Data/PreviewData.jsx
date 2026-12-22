@@ -179,6 +179,11 @@ export const artPreviewData = [
         imgsrc: "/thumbnail/witc.png"
     },
     {
+        id: "arabic",
+        headline: "Arabic Typography",
+        imgsrc: "/thumbnail/arabic.png"
+    },
+    {
         id: "hotel-together",
         headline: "Hotel Together",
         summary: "Logo design for the game Hotel Together",

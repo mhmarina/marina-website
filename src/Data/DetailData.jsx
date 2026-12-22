@@ -667,5 +667,17 @@ export const detailData = {
             "domain": "github",
             "url": "https://github.com/mhmarina/GPA-calculator"
         }]
+    },
+    "arabic": {
+        "header": "Arabic Typography",
+        "description": "As an Egyptian American, arabic is a core part of who I am. Arabic is such an expressive language, and I love seeing what I can do with it in terms of design.",
+        "hero": [{
+            "src": "/details/arabic/marina.png",
+            "caption": "Design exercise with my name"
+        },
+        {
+            "src": "details/arabic/nakhla.png",
+            "caption": "Logo desgin for Nakhla, a made up Arab coffee shop"
+        }]
     }
 }

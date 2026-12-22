@@ -23,9 +23,7 @@ a {
     border: 5px solid black;
     box-shadow: 15px 15px black;
 }
-.category-bar {
-    /* todo */
-}
+
 @media screen and (min-width: 441px){
     .section-header{
         font-family: Lucidity-Expand;
