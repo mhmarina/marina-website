@@ -37,9 +37,11 @@
     function trackPageView() {
       gtag('event', 'page_view', {
         page_location: window.location.href,
-        page_title: document.title
+        page_title: document.title,
+        custom_page_location: window.location.href // Added to preserve #hash fragments
       });
     }
+    
     trackPageView();
     window.addEventListener('hashchange', trackPageView);
   </script>
