@@ -7,6 +7,7 @@ export default defineConfig({
   base: '/',
   plugins: [react(), 
     ViteImageOptimizer({
+      includePublic: true,
       png: {
         // https://sharp.pixelplumbing.com/api-output#png
         quality: 10,
