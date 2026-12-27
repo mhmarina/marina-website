@@ -25,14 +25,25 @@
     <script type="module" crossorigin src="/assets/index-e6372bc6.js"></script>
     <link rel="stylesheet" href="/assets/index-976f1047.css">
   </head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KFFPX8TB"></script>
-  <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-0XS14M93K8', {
-      'page_location': window.location.href
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0XS14M93K8"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-0XS14M93K8', {
+      send_page_view: false
     });
+
+    function trackPageView() {
+      gtag('event', 'page_view', {
+        page_location: window.location.href,
+        page_title: document.title
+      });
+    }
+    trackPageView();
+    window.addEventListener('hashchange', trackPageView);
   </script>
   <body>
     <div id="root"></div>
