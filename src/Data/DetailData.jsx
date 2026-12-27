@@ -679,5 +679,8 @@ export const detailData = {
             "src": "details/arabic/nakhla.png",
             "caption": "Logo desgin for Nakhla, a made up Arab coffee shop"
         }]
+    },
+    "gallery": {
+        "custom": "gallery"
     }
 }

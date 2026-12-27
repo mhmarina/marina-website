@@ -188,5 +188,8 @@ export const artPreviewData = [
         headline: "Hotel Together",
         summary: "Logo design for the game Hotel Together",
         imgsrc: "/thumbnail/hotel-together.png"
+    },
+    {
+        id: "gallery"
     }
 ]

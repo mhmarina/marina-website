@@ -5,6 +5,7 @@ import { Section } from "../../Containers/Section";
 import { Link } from "../Link";
 import { Media } from "../Media";
 import { IFrame } from "../IFrame";
+import { CustomComponent } from "../CustomComponent";
 
 export function DetailsPage(){
     const { id } = useParams()
@@ -13,6 +14,7 @@ export function DetailsPage(){
         <div className="top-container" id="Details">
             {data ? <div className="inner-container">
                 {data["header"] && <div className="page-header">{data["header"]}</div>}
+                {data["custom"] && <CustomComponent name={data["custom"]}/>}
                 {data["hero"] && <div className="hero-container">
                     {data["hero"].map((h) => 
                         <Media
@@ -40,7 +42,7 @@ export function DetailsPage(){
                     sectionHeader={s["sectionHeader"]}
                     description={s["description"]}
                 />)}
-            </div> : <UnderConstructionPage/>}
+                </div> : <UnderConstructionPage/>}
         </div>
     )
 }
