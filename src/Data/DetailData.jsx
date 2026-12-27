@@ -337,19 +337,23 @@ export const detailData = {
             "description": "The visualizations should help the marketing agency better understand UVW’s target demographic in order to make more informed and targeted marketing campaigns. These visualizations were created using python (matplotlib, plotly, pandas, and geopandas)",
             "media": [{
                 "src": "/details/income-predictor/bar-chart.png",
-                "caption": "Bar chart of coefficients of Logistic Regression model"
+                "caption": "Bar chart of coefficients of Logistic Regression model",
+                "contain": true
             },
             {
                 "src": "/details/income-predictor/treemap.png",
-                "caption": "Using one hot encoding, we also get a weight for each specific category of categorical features, which we break down and represent as a Tree-map."
+                "caption": "Using one hot encoding, we also get a weight for each specific category of categorical features, which we break down and represent as a Tree-map.",
+                "contain": true
             },
             {
                 "src": "/details/income-predictor/sparklines.png",
-                "caption": "Sparklines depicting normal distributions for every continuous feature for every class label."
+                "caption": "Sparklines depicting normal distributions for every continuous feature for every class label.",
+                "contain": true
             },
             {
                 "src": "/details/income-predictor/map.png",
-                "caption": "Choropleth showing each native-country in the dataset."
+                "caption": "Choropleth showing each native-country in the dataset.",
+                "contain": true
             }],
         },
         {
