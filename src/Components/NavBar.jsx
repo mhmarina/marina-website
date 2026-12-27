@@ -13,6 +13,7 @@ export function Navbar() {
 
     const scrollToSection = (id) => {
         setClickedItem(id)
+        window.history.replaceState(null, "", `#/#${id}`);
         document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
     }
 
