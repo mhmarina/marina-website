@@ -90,3 +90,11 @@ a {
     color: #9d1f60;
     text-decoration: underline;
 }
+.category-bar-cntnr{
+    display: flex;
+    gap: 150px;
+    flex-direction: column;
+    div{
+        scroll-margin-top: 50px;
+    }
+}
