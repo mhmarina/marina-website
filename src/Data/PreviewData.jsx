@@ -153,10 +153,12 @@ export const  appDevPreviewData = [
 
 /** @type {PreviewData[]} */
 export const artPreviewData = [
-    // {
-    //     id: "gallery",
-    //     headline: "Gallery",
-    // },
+    {
+        id: "gallery",
+        headline: "Gallery",
+        summary: "A living collection of my art",
+        imgsrc: "thumbnail/gallery.png"
+    },
     {
         id: "soda-marketing",
         headline: "SoDA Marketing",
@@ -188,8 +190,5 @@ export const artPreviewData = [
         headline: "Hotel Together",
         summary: "Logo design for the game Hotel Together",
         imgsrc: "/thumbnail/hotel-together.png"
-    },
-    {
-        id: "gallery"
     }
 ]

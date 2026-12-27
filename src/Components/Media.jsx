@@ -4,6 +4,7 @@ export function Media({src, caption, hero, contain}){
         <img 
             src={`${src}`}
             className={hero && "hero"}
+            loading={hero ? "eager" : "lazy"}
             style={contain && {objectFit: "contain", objectPosition: "center"}}
         />
         {caption &&

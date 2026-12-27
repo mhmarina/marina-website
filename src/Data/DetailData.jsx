@@ -681,6 +681,7 @@ export const detailData = {
         }]
     },
     "gallery": {
-        "custom": "gallery"
+        "header": "Gallery",
+        "custom": "gallery",
     }
 }
