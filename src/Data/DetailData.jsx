@@ -594,6 +594,11 @@ export const detailData = {
                 "src": "/details/soda/merch/sticker-sheet.PNG",
                 "contain": true,
                 "caption": "custom sticker sheet"
+            },
+            {
+                "src": "/details/soda/merch/stickers2.png",
+                "contain": true,
+                "caption": "digital sticker sheet for our bear mascot that I designed"
             }, 
             {
                 "src": "/details/soda/merch/sticker-out.JPG",
